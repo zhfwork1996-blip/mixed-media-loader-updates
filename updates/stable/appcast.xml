@@ -3,6 +3,23 @@
     <channel>
         <title>混合素材加载器</title>
         <item>
+            <title>1.8.0</title>
+            <pubDate>Wed, 02 Dec 2026 09:02:26 +0000</pubDate>
+            <sparkle:version>10800</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[混合素材加载器 1.8.0 适用于 Apple Silicon Mac（macOS 13 或更高版本）。
+
+- 「文件 → 清空已加载链接」可一次移除网络素材，本地文件保留。在本次使用期间可从同一菜单撤销并找回标记、备注与原有顺序。
+- 新增批量下载源文件。可从选中项、当前筛选结果或整个素材库下载直链，查看进度、取消或重试。重名文件会自动区分。
+- 大图预览支持可收起、可调整宽度的信息栏，可在同一页查看标签、备注与来源。按 Esc 返回素材库。
+- 改进大量素材快速滚动时的缩略图复用。卡片尺寸恢复为 🥤 中杯、大杯、超大杯、不要这样，罗老师。
+
+已有用户可在应用菜单选择「检查更新…」。首次安装请下载 DMG，将 App 拖入「应用程序」。]]></description>
+            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.8.0/Mixed-Media-Loader-1.8.0-Apple-Silicon.zip" length="17659482" type="application/octet-stream" sparkle:edSignature="ww/HiXujOy2uam9Kp+SAcKgUPqQMI4jCvmB2tGbpDGfnArNhUFmazfS9aoVBtW1IzYNsbtW/jfH83yMsvqS2DQ=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Thu, 26 Nov 2026 15:43:32 +0800</pubDate>
             <sparkle:version>10700</sparkle:version>
