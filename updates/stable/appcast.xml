@@ -3,6 +3,29 @@
     <channel>
         <title>混合素材加载器</title>
         <item>
+            <title>1.9.0</title>
+            <pubDate>Tue, 29 Dec 2026 17:31:19 +0800</pubDate>
+            <sparkle:version>10900</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 混合素材加载器 1.9.0
+
+- 在卡片间的空白处拖动即可框选。按住 ⌘ 或 ⇧ 调整选区，按 Esc 清空选择。
+- 把素材拖到标签上，或把标签拖到选中的卡片上，即可批量打标。松手前可查看影响范围，按 ⌘Z 撤销。拖到「新建标签」可直接建标并应用。
+- 将多个标签拖入筛选栏，切换「全部满足」「任一满足」或「未标记」。常用组合可存为书签，返回时恢复选区和滚动位置。
+- 在侧栏快速分析选中的素材，随后把结果分组拖到标签上。导出和下载优先处理选区，预览时可开启打标后自动查看下一项。
+- 更新卡片布局、拖放反馈和过渡动效，换上奶茶杯图标。
+
+## 安装与更新
+
+适用于搭载 Apple Silicon 的 Mac，需 macOS 13 或更高版本。已安装用户可在应用菜单中选择「检查更新…」。首次安装请下载 DMG，将应用拖入「应用程序」文件夹。ZIP 用于应用内更新。
+
+本版本采用本地签名，未经过 Apple 公证。请确认下载来源可信后再打开。
+]]></description>
+            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.9.0/Mixed-Media-Loader-1.9.0-Apple-Silicon.zip" type="application/octet-stream" sparkle:edSignature="/hBC/Ic4+R6DyeAKnCL1VOGFypnK1us+l+j3ein13TxQyYg6wBOZSo6ClQn2FJGca638BSH0nniCEb9/pcRjCQ==" length="18472130"/>
+        </item>
+        <item>
             <title>1.8.0</title>
             <pubDate>Wed, 02 Dec 2026 09:02:26 +0000</pubDate>
             <sparkle:version>10800</sparkle:version>
@@ -35,158 +58,6 @@
 
 已有用户可在应用菜单中选择「检查更新…」。首次安装请下载 DMG，将 App 拖入「应用程序」。]]></description>
             <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.7.0/Mixed-Media-Loader-1.7.0-Apple-Silicon.zip" length="17529684" type="application/octet-stream" sparkle:edSignature="nd0CUG9p+k7wlA3hT9SLgQdtXSUmnFwXJtMmDhgyfWe52NgR1QkJWaipM4JgESB63QC2AKKDpQVY88MT7LjOBQ=="/>
-        </item>
-        <item>
-            <title>1.5.2</title>
-            <pubDate>Mon, 28 Sep 2026 13:22:11 +0800</pubDate>
-            <sparkle:version>10502</sparkle:version>
-            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.5.2
-
-修复 1.5.1 中仍存在的“大图点击详情后图片消失”问题。
-
-- **详情展开后图片保持可见**：修正详情背景越界绘制，避免覆盖上方图片及工具栏。该问题在 macOS 27 的正式版上复现，无需先放大或平移。
-- **修复范围集中**：保留现有图片加载、缩放、动画、标签、备注、分析报告及签名 URL 原文；共用背景视图只在自身边界内绘制。
-
-验证：125 项自动测试通过，新增绘制回归在旧代码上产生 8 次覆盖断言失败、修复后通过。使用最终 Release 构建的隔离测试应用完成详情开关、放大、全屏以及详情展开时切换图片的实机验收。
-
-适用于 Apple Silicon，macOS 13 及以上。沿用现有 ad hoc 应用签名，未做 Developer ID 公证。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.5.2/Mixed-Media-Loader-1.5.2-Apple-Silicon.zip" length="17273318" type="application/octet-stream" sparkle:edSignature="Y/rjJfj2yBWpY6wWctglR5Nbyq4xUUc+WJUAibb3wXuzYjPbo+KxTgff0iYWrXeRGsVt4SkOBUYRoffmFApYBw==" />
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 28 Sep 2026 10:59:54 +0800</pubDate>
-            <sparkle:version>10501</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.5.1
-
-修复大图展开详情时的预览空白问题，新增分析报告导出，并重新整理分析工作台流程。
-
-- **大图详情更稳定**：修复放大、平移后展开详情导致查看位置落到空白区域的问题；黑白对照同步保留位置。
-- **放大保持清晰**：修复“100%”和放大操作可能加载较小预览的问题，按实际显示尺寸获取清晰图片，避免不必要的重复解码。
-- **更直观的分析工作台**：分为“设置检测”和“结果与报告”。开始后直接显示进度，完成后展示状态统计，点击结果数量即可查看对应素材。
-- **分析报告导出**：完成或停止后生成本次检测快照，可保存离线 HTML 报告和全量 CSV 明细，包含任务设置、状态、异常说明及原始 URL。网页明细最多显示前 500 项，摘要统计覆盖全量；全部明细请导出 CSV。关闭应用前请保存报告。
-- **修复分析遗漏与状态问题**：重复 URL 按各项所需任务合并，修复“只补缺失”漏检；退出时保存已取消状态；结果跳转清除残留搜索条件。
-- **增强异常媒体稳定性**：修复极大 HLS 码率、时长及异常时长显示可能引发的整数溢出闪退。
-
-保留现有素材、标签、备注、人工确认及签名 URL 原文。适用于 Apple Silicon，macOS 13 及以上。
-
-验证：123 项自动测试通过；隔离测试应用完成详情切换、放大、结果跳转及 HTML / CSV 实际保存验收。Release 安装包通过架构、版本和嵌套签名检查。沿用现有 ad hoc 应用签名，未做 Developer ID 公证。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.5.1/Mixed-Media-Loader-1.5.1-Apple-Silicon.zip" length="17273124" type="application/octet-stream" sparkle:edSignature="hiP/AxSB29ucVSrUeAgdf6D7Q2GsbY5LLT//Ou0YCkpLY3v37kuuT38GhcH3SROcdcUfPtpvoe89vBwyVqolCA==" />
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Thu, 17 Sep 2026 11:36:18 +0800</pubDate>
-            <sparkle:version>10500</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.5.0
-
-本次更新增加幻影坦克检测和黑白对照，整理素材浏览与分析布局，并包含 macOS 27 大图底部详情按钮背景修复。
-
-- **幻影坦克检测**：支持单图、批量检测、结果筛选及人工确认，卡片可直接进入对照。分析原始透明图片，后台限流执行；动图最多抽样 3 帧。结果表示“疑似”，可能误报或漏报，适用于透明度产生黑白背景差异的常见幻影图。
-- **大图对照**：黑底、白底、棋盘格及黑白双栏对照，联动缩放、位置、旋转和镜像。底部“详情 / 备注”固定显示，展开区域可拖动调整高度。
-- **复制图片**：保留右键复制透明图片，新增合成黑底或白底复制；复制结果为静态图，合成副本长边上限 4096 px。
-- **更紧凑的原生布局**：精简侧栏和卡片常规信息，多选时提供批量操作。分析工作台整合到主窗口，高级参数按需展开。
-- **卡片尺寸预览**：保留“中杯 / 大杯 / 超大杯 / 一大坨”和自定义大小，增加直观尺寸示意。
-- **性能优化**：减少筛选中的元数据复制和临时数组；不引入第三方 UI 框架，优先保证稳定与响应速度。
-
-保留现有素材功能、标签、备注和签名 URL 原文。适用于 Apple Silicon，macOS 13 及以上。
-
-验证：89 项自动测试通过，补充 6 项对照工作流检查通过，Release 安装包和更新签名已验证。最终 Release 的完整实机交互验收尚未补齐；检测准确率及界面帧率未做真实素材集量化。本包沿用现有 ad hoc 应用签名，未做 Developer ID 公证。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.5.0/Mixed-Media-Loader-1.5.0-Apple-Silicon.zip" length="17190754" type="application/octet-stream" sparkle:edSignature="u5Ztiyk+8Zhbu0WM4RLTwitDmW+jvzq08rkRMDMVNVhryPVz/oGt5KMGhNhgwuO0B//OmipJUuYK+VtfBdOOAA==" />
-        </item>
-        <item>
-            <title>1.4.1</title>
-            <pubDate>Wed, 16 Sep 2026 14:56:31 +0800</pubDate>
-            <sparkle:version>10401</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.4.1
-
-- 修复图片加载取消时的网络会话竞态，避免在 macOS 27 及旧系统上触发闪退。
-- 修复大图旋转、镜像、恢复视图的黑屏问题，改善主窗口与独立预览窗口的画布布局和 100% 显示。
-- 图片卡片及大图预览新增右键“复制图片”，可粘贴到支持图片的应用；保留原有复制链接功能。
-- 图片复制在后台编码，后发复制优先，避免等待网络时覆盖用户新复制的内容。
-
-复制图片沿用预览大小限制（编码源 64 MiB、长边 8192 px）；GIF 等动图复制为静态首帧，浏览时的旋转/镜像不修改原图。保留原始签名 URL 和已有素材数据。
-
-仅支持 Apple Silicon，最低 macOS 13，继续采用内部 ad-hoc 签名。本机 macOS 27 已验证已定位闪退的修复及主要图片操作；长期业务压力与最终全屏组合仍需持续验证。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.4.1/Mixed-Media-Loader-1.4.1-Apple-Silicon.zip" length="17099674" type="application/octet-stream" sparkle:edSignature="TJE1MkTSC3pJXGPU6tEX93GZXQobOMK4wbdibi3gtbbQyRWnHFWL6UAoRJXqwx2pu3YA4QaNdMBHs6zfQV7CBg==" />
-        </item>
-        <item>
-            <title>1.4.0</title>
-            <pubDate>Thu, 10 Sep 2026 11:34:05 +0800</pubDate>
-            <sparkle:version>10400</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.4.0
-
-- 新增分析工作台：自定义范围、检测任务、条件和保存方案，点击结果分类定位链接异常，支持重试、标注及导出。
-- 素材卡片新增「中杯、大杯、超大杯、一大坨」四档尺寸及连续调整，默认超大杯。
-- 取消固定右侧详情栏，预览在主窗口展开，详情与备注放到底部；保留独立窗口和全屏，退出定位到最后观看的素材。
-- 单击选择，双击或空格预览，支持批量选择；标签库可自定义名称、颜色、分组和组内单选，支持批量应用、撤销及侧栏固定。
-- 可见 GIF、APNG、动态 WebP 卡片直接播放，离屏暂停；增加音频卡片和播放入口，完善视频兼容取帧。
-- 改进取消、限并发、缓存和后台导出；修复失败检测覆盖已知属性、源尺寸混淆及搜索清除后筛选残留等问题。
-- 保留原始签名 URL、重复素材及旧分类/审核原字段；旧标记迁移到可编辑的历史标签组，迁移前自动备份。
-
-仅支持 Apple Silicon、macOS 13 及以上。继续采用内部 ad-hoc 签名。格式能力取决于系统和内置解码器，不保证所有编码变体；本轮实测常见静态图片、GIF/APNG/WebP 动图、H.264 MP4 和 WAV。首次启动会迁移标签数据；请勿同时运行不同版本编辑同一素材库。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.4.0/Mixed-Media-Loader-1.4.0-Apple-Silicon.zip" length="17340820" type="application/octet-stream" sparkle:edSignature="ibq0k1fVlJKS6xz6cM1cP1BLtv9PnH6Bd5jxPTbuhoJcu228AXPfNBN+iivwSYehTi28nHktMdYmLOtGE5s/Dw==" />
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Mon, 07 Sep 2026 15:32:39 +0800</pubDate>
-            <sparkle:version>10300</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.3.0
-
-## 重点更新
-
-- 大幅减少大量素材缩略图加载时的主线程全量重算，优化侧栏计数、卡片刷新和滚动流畅度。
-- 批量素材分析升级为图片/视频通用工作流，可独立选择媒体属性、链接可访问性、画面 OCR/条码分析。
-- 通用筛选支持精确大小、宽度和高度；视频继续支持时长和帧率，并可选择“满足任一”或“满足全部”。
-- 链接检测支持 HTTP 状态、跳转地址、响应耗时和文件大小，重复 URL 只请求一次并同步回填全部素材。
-- 修复链接响应缺少 Content-Length 时清空已有准确文件大小的问题，提升 HLS、OSS 和 CDN 链接的数据可靠性。
-- 批量分析增加确定型进度条和快速取消，停止后保留已经完成的结果。
-- 增加缩略图淡入、拖拽反馈、卡片及侧栏状态动画，并遵循系统“减少动态效果”设置。
-- 重新制作符合 macOS 风格的圆角应用图标，保留原有便便主体并改善透明边缘、小尺寸清晰度和视觉层次。
-
-## 兼容性
-
-- 仅支持 Apple Silicon Mac，最低 macOS 13。
-- 内部分发版本继续使用 ad-hoc 签名；首次安装如被系统拦截，请在系统设置的“隐私与安全性”中允许打开。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.3.0/Mixed-Media-Loader-1.3.0-Apple-Silicon.zip" length="17065244" type="application/octet-stream" sparkle:edSignature="0GQQmAfL0CJ7DGzjXXWoClR80GixbDZ2MHkeC9zvPo+TelLKHDKOxy24X+mUzBw4evr5mq0F1nmHbW+c3PzzDg==" />
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Fri, 04 Sep 2026 17:23:48 +0800</pubDate>
-            <sparkle:version>10201</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"># 混合素材加载器 1.2.1
-
-## 更新内容
-
-- 更换全新的应用图标，并生成完整的 macOS Retina 图标尺寸。
-- 保持 1.2.0 的批量分析、流媒体兼容播放、OSS URL 探测和性能优化能力不变。
-</description>
-            <enclosure url="https://github.com/zhfwork1996-blip/mixed-media-loader-updates/releases/download/v1.2.1/Mixed-Media-Loader-1.2.1-Apple-Silicon.zip" length="16938291" type="application/octet-stream" sparkle:edSignature="21o63VlADSmOF3XIV/p74x4rEuGZ2Y59Z38WruNdb/3x9AQV8a9KTtdngfZmEvgbcenhGtcYJK08VhWLOZ4XBg==" />
         </item>
     </channel>
 </rss>
